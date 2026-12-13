@@ -6,6 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="842baec1-3b68-4b54-b65d-02458127a826" name="Changes" comment="h">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Liikuv ruut ekraanil.py" beforeDir="false" afterPath="$PROJECT_DIR$/Liikuv ruut ekraanil.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -118,47 +119,48 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.Akna loomine ja kujundid foor lisa.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Akna loomine ja kujundid foor.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Akna loomine ja kujundid lisa.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Akna loomine ja kujundid lumememm lisa.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Akna loomine ja kujundid.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Objektide animeerimine sissejuhatus 2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Objektide animeerimine sissejuhatus.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Piltide animeerimine.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Ping-Pong 6.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Ping-Pong.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Ping-Pong2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Tekstide ja piltide kasutamine lisa.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Tekstide ja piltide kasutamine.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Tsüklid ja funktsioonid sissejuhatus.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Tsüklid ja funktsioonid.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Uue mängu loomine 7.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;memory.settings&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Akna loomine ja kujundid foor lisa.executor": "Run",
+    "Python.Akna loomine ja kujundid foor.executor": "Run",
+    "Python.Akna loomine ja kujundid lisa.executor": "Run",
+    "Python.Akna loomine ja kujundid lumememm lisa.executor": "Run",
+    "Python.Akna loomine ja kujundid.executor": "Run",
+    "Python.Liikuv ruut ekraanil.executor": "Run",
+    "Python.Objektide animeerimine sissejuhatus 2.executor": "Run",
+    "Python.Objektide animeerimine sissejuhatus.executor": "Run",
+    "Python.Piltide animeerimine.executor": "Run",
+    "Python.Ping-Pong 6.executor": "Run",
+    "Python.Ping-Pong.executor": "Run",
+    "Python.Ping-Pong2.executor": "Run",
+    "Python.Tekstide ja piltide kasutamine lisa.executor": "Run",
+    "Python.Tekstide ja piltide kasutamine.executor": "Run",
+    "Python.Tsüklid ja funktsioonid sissejuhatus.executor": "Run",
+    "Python.Tsüklid ja funktsioonid.executor": "Run",
+    "Python.Uue mängu loomine 7.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "ai.playground.ignore.import.keys.banner.in.settings": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "memory.settings",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -196,7 +198,7 @@
       <workItem from="1781238757014" duration="45000" />
       <workItem from="1781238867990" duration="525000" />
       <workItem from="1797175674185" duration="2493000" />
-      <workItem from="1797178199185" duration="1814000" />
+      <workItem from="1797178199185" duration="3456000" />
     </task>
     <task id="LOCAL−00001" summary="Akna loomise ülesanne">
       <option name="closed" value="true" />
@@ -345,7 +347,14 @@
       <option name="presentableId" value="LOCAL−00021" />
       <updated>1797177831725</updated>
     </task>
-    <option name="localTasksCounter" value="22" />
+    <task id="LOCAL−00022" summary="h">
+      <option name="closed" value="true" />
+      <created>1797182193778</created>
+      <option name="number" value="LOCAL−00022" />
+      <option name="presentableId" value="LOCAL−00022" />
+      <updated>1797182193778</updated>
+    </task>
+    <option name="localTasksCounter" value="23" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -377,19 +386,20 @@
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Ping_Pong.coverage" NAME="Ping-Pong Coverage Results" MODIFIED="1780653112567" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Tekstide_ja_piltide_kasutamine.coverage" NAME="Tekstide ja piltide kasutamine Coverage Results" MODIFIED="1777455877950" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Uue_mängu_loomine_7.coverage" NAME="Uue mängu loomine 7 Coverage Results" MODIFIED="1797176281817" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Uue_mängu_loomine_7.coverage" NAME="Uue mängu loomine 7 Coverage Results" MODIFIED="1797183088839" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Liikuv_ruut_ekraanil.coverage" NAME="Liikuv ruut ekraanil Coverage Results" MODIFIED="1797184170099" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Tsüklid_ja_funktsioonid.coverage" NAME="Tsüklid ja funktsioonid Coverage Results" MODIFIED="1797179644357" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Akna_loomine_ja_kujundid.coverage" NAME="Akna loomine ja kujundid Coverage Results" MODIFIED="1797176396632" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Tekstide_ja_piltide_kasutamine_lisa.coverage" NAME="Tekstide ja piltide kasutamine lisa Coverage Results" MODIFIED="1797177844012" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Akna_loomine_ja_kujundid_foor.coverage" NAME="Akna loomine ja kujundid foor Coverage Results" MODIFIED="1797176644516" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Akna_loomine_ja_kujundid_lumememm_lisa.coverage" NAME="Akna loomine ja kujundid lumememm lisa Coverage Results" MODIFIED="1797177157697" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Piltide_animeerimine.coverage" NAME="Piltide animeerimine Coverage Results" MODIFIED="1780555854147" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Objektide_animeerimine_sissejuhatus.coverage" NAME="Objektide animeerimine sissejuhatus Coverage Results" MODIFIED="1779876490437" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Piltide_animeerimine.coverage" NAME="Piltide animeerimine Coverage Results" MODIFIED="1797182216682" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Tsüklid_ja_funktsioonid_sissejuhatus.coverage" NAME="Tsüklid ja funktsioonid sissejuhatus Coverage Results" MODIFIED="1777880957600" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Ping_Pong2.coverage" NAME="Ping-Pong2 Coverage Results" MODIFIED="1780658552195" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Objektide_animeerimine_sissejuhatus.coverage" NAME="Objektide animeerimine sissejuhatus Coverage Results" MODIFIED="1797182127171" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Ping_Pong2.coverage" NAME="Ping-Pong2 Coverage Results" MODIFIED="1797182558433" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Objektide_animeerimine_sissejuhatus_2.coverage" NAME="Objektide animeerimine sissejuhatus 2 Coverage Results" MODIFIED="1797182106399" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Akna_loomine_ja_kujundid_foor_lisa.coverage" NAME="Akna loomine ja kujundid foor lisa Coverage Results" MODIFIED="1797176890906" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Ping_Pong_6.coverage" NAME="Ping-Pong 6 Coverage Results" MODIFIED="1780997656223" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Ping_Pong_6.coverage" NAME="Ping-Pong 6 Coverage Results" MODIFIED="1797182608504" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Akna_loomine_ja_kujundid_lisa.coverage" NAME="Akna loomine ja kujundid lisa Coverage Results" MODIFIED="1797175702922" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
