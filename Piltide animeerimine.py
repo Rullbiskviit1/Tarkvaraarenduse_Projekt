@@ -8,7 +8,7 @@ pygame.init()
 laius = 640
 kõrgus = 480
 ekraan = pygame.display.set_mode((laius, kõrgus))
-pygame.display.set_caption("Ralli Mäng - Pööratud Sinised Autod")
+pygame.display.set_caption("Ralli")
 
 # Piltide laadimine
 taust = pygame.image.load("bg_rally.jpg")
