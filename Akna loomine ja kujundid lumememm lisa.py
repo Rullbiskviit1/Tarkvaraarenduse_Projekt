@@ -3,7 +3,7 @@ import pygame
 # 1. Initsialiseerime PyGame'i ja tekitame akna
 pygame.init()
 aken = pygame.display.set_mode((300, 300))
-pygame.display.set_caption("Lumemees – Steven Jürimäe")
+pygame.display.set_caption("Lumememm – Steven Jürimäe")
 
 # Värvid (RGB)
 HELESINIHE = (173, 216, 230)

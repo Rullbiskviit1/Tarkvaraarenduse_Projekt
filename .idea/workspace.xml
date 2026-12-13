@@ -5,8 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="842baec1-3b68-4b54-b65d-02458127a826" name="Changes" comment="Ü7">
-      <change beforePath="$PROJECT_DIR$/.idea/Tarkvaraarenduse_Projekt.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Tarkvaraarenduse_Projekt.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Akna loomine ja kujundid foor lisa.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Akna loomine ja kujundid foor.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Akna loomine ja kujundid lisa.py" beforeDir="false" afterPath="$PROJECT_DIR$/Akna loomine ja kujundid lumememm lisa.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Akna loomine ja kujundid.py" beforeDir="false" afterPath="$PROJECT_DIR$/Akna loomine ja kujundid lumememm.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tekstide ja piltide kasutamine lisa.py" beforeDir="false" afterPath="$PROJECT_DIR$/Tekstide ja piltide kasutamine lisa.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,7 +42,7 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/Rullbiskviit1/Tarkvaraarenduse_Projekt.git&quot;,
-    &quot;accountId&quot;: &quot;4a9bb221-4632-4a52-97c9-17abed85262d&quot;
+    &quot;accountId&quot;: &quot;a4473273-a13b-434d-b76c-c012a81a3269&quot;
   }
 }</component>
   <component name="HighlightingSettingsPerFile">
@@ -50,61 +54,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="3.090419781254986E-114" />
-      <entry key="S2" value="4.192802143764843E-29" />
-      <entry key="S5" value="4.456584269788693E-12" />
-      <entry key="S10" value="2.1145380156473866E-6" />
-      <entry key="S30" value="0.017545116826138685" />
-      <entry key="S60" value="0.31575705770174894" />
-      <entry key="M2" value="1.7774518171273928" />
-      <entry key="M5" value="5.481603016737615" />
-      <entry key="M10" value="8.089410040705333" />
-      <entry key="M15" value="9.282964156565955" />
-      <entry key="M30" value="12.17370844752276" />
-      <entry key="H1" value="21.626706505644066" />
-      <entry key="H2" value="39.77993471663478" />
-      <entry key="H4" value="59.21497439726918" />
-      <entry key="D1" value="85.97325449818041" />
-      <entry key="W1" value="91.95507765807929" />
-    </decayedCancelled>
-    <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000000127016" />
-      <entry key="S10" value="1.0000035650624093" />
-      <entry key="S30" value="1.0163174756908306" />
-      <entry key="S60" value="1.155881424057393" />
-      <entry key="M2" value="1.5312499677543496" />
-      <entry key="M5" value="2.161544963731016" />
-      <entry key="M10" value="2.5207586209042763" />
-      <entry key="M15" value="2.6654188604377773" />
-      <entry key="M30" value="2.8399436740949424" />
-      <entry key="H1" value="3.1212703857689843" />
-      <entry key="H2" value="3.746992200944775" />
-      <entry key="H4" value="4.517404201712476" />
-      <entry key="D1" value="5.680313319066318" />
-      <entry key="W1" value="5.952140268451206" />
+      <entry key="S2" value="1.0000000000000024" />
+      <entry key="S5" value="1.0000019606947521" />
+      <entry key="S10" value="1.0019543754447835" />
+      <entry key="S30" value="1.2410173367401933" />
+      <entry key="S60" value="1.9926128650840889" />
+      <entry key="M2" value="3.28139641116474" />
+      <entry key="M5" value="6.6524301862029915" />
+      <entry key="M10" value="11.993653662857211" />
+      <entry key="M15" value="15.810126106442207" />
+      <entry key="M30" value="22.748691401585344" />
+      <entry key="H1" value="34.16606305921303" />
+      <entry key="H2" value="53.526430681929" />
+      <entry key="H4" value="74.49746557515834" />
+      <entry key="D1" value="104.10004583428722" />
+      <entry key="W1" value="110.82216728968402" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="8.199049296429688E-91" />
+      <entry key="S2" value="3.0091294729025374E-23" />
+      <entry key="S5" value="9.80339157124459E-10" />
+      <entry key="S10" value="3.1310368204868786E-5" />
+      <entry key="S30" value="0.03151829565229191" />
+      <entry key="S60" value="0.17753660833459733" />
+      <entry key="M2" value="0.42367944437310456" />
+      <entry key="M5" value="0.8690783869382199" />
+      <entry key="M10" value="1.5299974875038405" />
+      <entry key="M15" value="2.013469483595253" />
+      <entry key="M30" value="2.7868365268491617" />
+      <entry key="H1" value="3.485911585222591" />
+      <entry key="H2" value="4.34869578686464" />
+      <entry key="H4" value="5.272498776326827" />
+      <entry key="D1" value="6.6281635229667" />
+      <entry key="W1" value="6.944312415853291" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.280958936515714E-5" />
-      <entry key="MS500" value="0.11792978136192" />
-      <entry key="S2" value="0.5860111418372569" />
-      <entry key="S5" value="0.8075368498270872" />
-      <entry key="S10" value="0.8986359257106284" />
-      <entry key="S30" value="0.9982897628801811" />
-      <entry key="S60" value="1.449910925421971" />
-      <entry key="M2" value="3.289895193732525" />
-      <entry key="M5" value="7.62834442861641" />
-      <entry key="M10" value="10.600325046312788" />
-      <entry key="M15" value="11.941083303336951" />
-      <entry key="M30" value="15.009077339177097" />
-      <entry key="H1" value="24.744053568192804" />
-      <entry key="H2" value="43.52330560296155" />
-      <entry key="H4" value="63.72965335214407" />
-      <entry key="D1" value="91.65289997896022" />
-      <entry key="W1" value="97.90711564062154" />
+      <entry key="MS100" value="4.636824550540985E-12" />
+      <entry key="MS500" value="0.005410583859808297" />
+      <entry key="S2" value="0.2712133313024524" />
+      <entry key="S5" value="0.5933700374640692" />
+      <entry key="S10" value="0.772104958436097" />
+      <entry key="S30" value="1.1807358366216831" />
+      <entry key="S60" value="2.110783098049946" />
+      <entry key="M2" value="3.665993587210348" />
+      <entry key="M5" value="7.500529063059639" />
+      <entry key="M10" value="13.509974796989207" />
+      <entry key="M15" value="17.812918224146262" />
+      <entry key="M30" value="25.528601472452696" />
+      <entry key="H1" value="37.646792460255284" />
+      <entry key="H2" value="57.87085410455258" />
+      <entry key="H4" value="79.76686854449811" />
+      <entry key="D1" value="110.72746143769443" />
+      <entry key="W1" value="117.76636524516974" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -122,7 +126,10 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Akna loomine ja kujundid foor lisa.executor": "Run",
+    "Python.Akna loomine ja kujundid foor.executor": "Run",
     "Python.Akna loomine ja kujundid lisa.executor": "Run",
+    "Python.Akna loomine ja kujundid lumememm lisa.executor": "Run",
     "Python.Akna loomine ja kujundid.executor": "Run",
     "Python.Objektide animeerimine sissejuhatus 2.executor": "Run",
     "Python.Objektide animeerimine sissejuhatus.executor": "Run",
@@ -145,11 +152,14 @@
     "git-widget-placeholder": "master",
     "junie.onboarding.icon.badge.shown": "true",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "vcs.Git",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyIntegratedToolsModulesConfigurable",
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   }
@@ -157,7 +167,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-PY-263.8311.194" />
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
       </set>
     </attachedChunks>
   </component>
@@ -187,6 +198,9 @@
       <workItem from="1780996380106" duration="5737000" />
       <workItem from="1781073040349" duration="2782000" />
       <workItem from="1781076877956" duration="52000" />
+      <workItem from="1781238757014" duration="45000" />
+      <workItem from="1781238867990" duration="525000" />
+      <workItem from="1797175674185" duration="2086000" />
     </task>
     <task id="LOCAL−00001" summary="Akna loomise ülesanne">
       <option name="closed" value="true" />
@@ -357,18 +371,21 @@
     </breakpoint-manager>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Ping_Pong2.coverage" NAME="Ping-Pong2 Coverage Results" MODIFIED="1780658552195" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Objektide_animeerimine_sissejuhatus.coverage" NAME="Objektide animeerimine sissejuhatus Coverage Results" MODIFIED="1779876490437" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Piltide_animeerimine.coverage" NAME="Piltide animeerimine Coverage Results" MODIFIED="1780555854147" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Uue_mängu_loomine_7.coverage" NAME="Uue mängu loomine 7 Coverage Results" MODIFIED="1781006138384" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Objektide_animeerimine_sissejuhatus_2.coverage" NAME="Objektide animeerimine sissejuhatus 2 Coverage Results" MODIFIED="1779876344908" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Tekstide_ja_piltide_kasutamine.coverage" NAME="Tekstide ja piltide kasutamine Coverage Results" MODIFIED="1777455877950" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Ping_Pong_6.coverage" NAME="Ping-Pong 6 Coverage Results" MODIFIED="1780997656223" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Tsüklid_ja_funktsioonid_sissejuhatus.coverage" NAME="Tsüklid ja funktsioonid sissejuhatus Coverage Results" MODIFIED="1777880957600" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Tekstide_ja_piltide_kasutamine_lisa.coverage" NAME="Tekstide ja piltide kasutamine lisa Coverage Results" MODIFIED="1777465406665" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Tsüklid_ja_funktsioonid.coverage" NAME="Tsüklid ja funktsioonid Coverage Results" MODIFIED="1779876816338" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Akna_loomine_ja_kujundid.coverage" NAME="Akna loomine ja kujundid Coverage Results" MODIFIED="1779864727177" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Ping_Pong.coverage" NAME="Ping-Pong Coverage Results" MODIFIED="1780653112567" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Akna_loomine_ja_kujundid_lisa.coverage" NAME="Akna loomine ja kujundid lisa Coverage Results" MODIFIED="1779867675351" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Tekstide_ja_piltide_kasutamine.coverage" NAME="Tekstide ja piltide kasutamine Coverage Results" MODIFIED="1777455877950" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Uue_mängu_loomine_7.coverage" NAME="Uue mängu loomine 7 Coverage Results" MODIFIED="1797176281817" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Tsüklid_ja_funktsioonid.coverage" NAME="Tsüklid ja funktsioonid Coverage Results" MODIFIED="1779876816338" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Akna_loomine_ja_kujundid.coverage" NAME="Akna loomine ja kujundid Coverage Results" MODIFIED="1797176396632" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Tekstide_ja_piltide_kasutamine_lisa.coverage" NAME="Tekstide ja piltide kasutamine lisa Coverage Results" MODIFIED="1797177770835" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Akna_loomine_ja_kujundid_foor.coverage" NAME="Akna loomine ja kujundid foor Coverage Results" MODIFIED="1797176644516" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Akna_loomine_ja_kujundid_lumememm_lisa.coverage" NAME="Akna loomine ja kujundid lumememm lisa Coverage Results" MODIFIED="1797177157697" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Piltide_animeerimine.coverage" NAME="Piltide animeerimine Coverage Results" MODIFIED="1780555854147" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Objektide_animeerimine_sissejuhatus.coverage" NAME="Objektide animeerimine sissejuhatus Coverage Results" MODIFIED="1779876490437" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Tsüklid_ja_funktsioonid_sissejuhatus.coverage" NAME="Tsüklid ja funktsioonid sissejuhatus Coverage Results" MODIFIED="1777880957600" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Ping_Pong2.coverage" NAME="Ping-Pong2 Coverage Results" MODIFIED="1780658552195" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Objektide_animeerimine_sissejuhatus_2.coverage" NAME="Objektide animeerimine sissejuhatus 2 Coverage Results" MODIFIED="1779876344908" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Akna_loomine_ja_kujundid_foor_lisa.coverage" NAME="Akna loomine ja kujundid foor lisa Coverage Results" MODIFIED="1797176890906" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Ping_Pong_6.coverage" NAME="Ping-Pong 6 Coverage Results" MODIFIED="1780997656223" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Akna_loomine_ja_kujundid_lisa.coverage" NAME="Akna loomine ja kujundid lisa Coverage Results" MODIFIED="1797175702922" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>

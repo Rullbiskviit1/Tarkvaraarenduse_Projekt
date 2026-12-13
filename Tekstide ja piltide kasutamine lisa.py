@@ -22,6 +22,9 @@ sword = pygame.image.load("Sword.png")
 
 logo = pygame.image.load("VIKK logo.png")
 
+tulevik = pygame.image.load("Tulevik2050.png")
+tulevik = pygame.transform.scale(tulevik, (50, 70))
+
 muuja = pygame.image.load("seller.png")
 muuja = pygame.transform.scale(muuja, [265, 314])
 jutumull = pygame.image.load("chat.png")
@@ -62,6 +65,8 @@ while tootab:
     ekraan.blit(sword, (320, 100))
 
     ekraan.blit(logo, (0, 0))
+
+    ekraan.blit(tulevik, (450, 0))
 
     # Värskendame ekraani, et muudatused nähtavale ilmuksid
     pygame.display.flip()
