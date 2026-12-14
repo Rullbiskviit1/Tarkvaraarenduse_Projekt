@@ -6,7 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="842baec1-3b68-4b54-b65d-02458127a826" name="Changes" comment="h">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Liikuv ruut ekraanil.py" beforeDir="false" afterPath="$PROJECT_DIR$/Liikuv ruut ekraanil.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,61 +49,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000000000264" />
-      <entry key="S5" value="1.0000037057650046" />
-      <entry key="S10" value="1.0019287967174202" />
-      <entry key="S30" value="1.1543798753418384" />
-      <entry key="S60" value="1.7027961094427566" />
-      <entry key="M2" value="2.9487759356156946" />
-      <entry key="M5" value="6.400843703424801" />
-      <entry key="M10" value="11.8066763653474" />
-      <entry key="M15" value="15.748995006722016" />
-      <entry key="M30" value="22.97201903513118" />
-      <entry key="H1" value="34.577759314491445" />
-      <entry key="H2" value="54.063595168007836" />
-      <entry key="H4" value="75.17468174282507" />
-      <entry key="D1" value="105.02473536276383" />
-      <entry key="W1" value="111.81071037348792" />
+      <entry key="MS100" value="1.0089035227638274" />
+      <entry key="MS500" value="1.6227143483861743" />
+      <entry key="S2" value="2.48670858174315" />
+      <entry key="S5" value="2.7755700612592777" />
+      <entry key="S10" value="2.886117614983288" />
+      <entry key="S30" value="3.1114067082736168" />
+      <entry key="S60" value="3.674735511360809" />
+      <entry key="M2" value="4.927345536755714" />
+      <entry key="M5" value="8.384083566302014" />
+      <entry key="M10" value="13.791887845195427" />
+      <entry key="M15" value="17.736020138316142" />
+      <entry key="M30" value="24.962677127405136" />
+      <entry key="H1" value="36.570795451412955" />
+      <entry key="H2" value="56.05818847693799" />
+      <entry key="H4" value="77.17093574887468" />
+      <entry key="D1" value="107.02386531918351" />
+      <entry key="W1" value="113.81057810165882" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="4.004365766290353E-145" />
-      <entry key="S2" value="7.954876378920727E-37" />
-      <entry key="S5" value="3.632899418184431E-15" />
-      <entry key="S10" value="6.02735382915623E-8" />
-      <entry key="S30" value="0.003920807880548313" />
-      <entry key="S60" value="0.06261730003231314" />
-      <entry key="M2" value="0.2516173610722838" />
-      <entry key="M5" value="0.7055702055487371" />
-      <entry key="M10" value="1.3785780506946677" />
-      <entry key="M15" value="1.878331087291767" />
-      <entry key="M30" value="2.6916900025054358" />
-      <entry key="H1" value="3.4258878465846156" />
-      <entry key="H2" value="4.311093226339717" />
-      <entry key="H4" value="5.2496540077450256" />
-      <entry key="D1" value="6.623368423058259" />
-      <entry key="W1" value="6.943594505282386" />
+      <entry key="MS500" value="9.656509871436366E-146" />
+      <entry key="S2" value="5.574488799550723E-37" />
+      <entry key="S5" value="3.151243906359551E-15" />
+      <entry key="S10" value="5.6135941306435277E-8" />
+      <entry key="S30" value="0.0038289556545961913" />
+      <entry key="S60" value="0.06187948984960469" />
+      <entry key="M2" value="0.25013058380781816" />
+      <entry key="M5" value="0.7038995876084918" />
+      <entry key="M10" value="1.3769450153830465" />
+      <entry key="M15" value="1.8768474392663013" />
+      <entry key="M30" value="2.690626742281456" />
+      <entry key="H1" value="3.4252111397444955" />
+      <entry key="H2" value="4.310667425717583" />
+      <entry key="H4" value="5.249394750867204" />
+      <entry key="D1" value="6.623313905523995" />
+      <entry key="W1" value="6.94358634049021" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9330329915368074" />
-      <entry key="MS500" value="0.9862327044933592" />
-      <entry key="S2" value="0.9965402628278749" />
-      <entry key="S5" value="0.9986168649866372" />
-      <entry key="S10" value="1.000793421655542" />
-      <entry key="S30" value="1.1466499646012163" />
-      <entry key="S60" value="1.744359324788186" />
-      <entry key="M2" value="3.1771251175733513" />
-      <entry key="M5" value="7.0893583738160375" />
-      <entry key="M10" value="13.172920019516527" />
-      <entry key="M15" value="17.61735766121886" />
-      <entry key="M30" value="25.65701520980782" />
-      <entry key="H1" value="37.99855228326104" />
-      <entry key="H2" value="58.37045200993493" />
-      <entry key="H4" value="80.42125287579388" />
-      <entry key="D1" value="111.64735632711457" />
-      <entry key="W1" value="118.75419041877501" />
+      <entry key="MS100" value="0.8542113102240981" />
+      <entry key="MS500" value="1.447597304455612" />
+      <entry key="S2" value="2.3911634839063254" />
+      <entry key="S5" value="2.7304537021413764" />
+      <entry key="S10" value="2.861852007096913" />
+      <entry key="S30" value="3.0958294200132745" />
+      <entry key="S60" value="3.7117572825064715" />
+      <entry key="M2" value="5.152310134288346" />
+      <entry key="M5" value="9.070151608807942" />
+      <entry key="M10" value="15.156104498577337" />
+      <entry key="M15" value="19.60263454976404" />
+      <entry key="M30" value="27.646476409348736" />
+      <entry key="H1" value="39.99084457081579" />
+      <entry key="H2" value="60.36458585957041" />
+      <entry key="H4" value="82.41723073800739" />
+      <entry key="D1" value="113.64642893219269" />
+      <entry key="W1" value="120.75404957657754" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -198,7 +197,7 @@
       <workItem from="1781238757014" duration="45000" />
       <workItem from="1781238867990" duration="525000" />
       <workItem from="1797175674185" duration="2493000" />
-      <workItem from="1797178199185" duration="3456000" />
+      <workItem from="1797178199185" duration="4054000" />
     </task>
     <task id="LOCAL−00001" summary="Akna loomise ülesanne">
       <option name="closed" value="true" />
@@ -354,7 +353,14 @@
       <option name="presentableId" value="LOCAL−00022" />
       <updated>1797182193778</updated>
     </task>
-    <option name="localTasksCounter" value="23" />
+    <task id="LOCAL−00023" summary="h">
+      <option name="closed" value="true" />
+      <created>1797184201130</created>
+      <option name="number" value="LOCAL−00023" />
+      <option name="presentableId" value="LOCAL−00023" />
+      <updated>1797184201130</updated>
+    </task>
+    <option name="localTasksCounter" value="24" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -387,7 +393,7 @@
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Ping_Pong.coverage" NAME="Ping-Pong Coverage Results" MODIFIED="1780653112567" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Tekstide_ja_piltide_kasutamine.coverage" NAME="Tekstide ja piltide kasutamine Coverage Results" MODIFIED="1777455877950" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Uue_mängu_loomine_7.coverage" NAME="Uue mängu loomine 7 Coverage Results" MODIFIED="1797183088839" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Liikuv_ruut_ekraanil.coverage" NAME="Liikuv ruut ekraanil Coverage Results" MODIFIED="1797184170099" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Liikuv_ruut_ekraanil.coverage" NAME="Liikuv ruut ekraanil Coverage Results" MODIFIED="1797184307295" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Tsüklid_ja_funktsioonid.coverage" NAME="Tsüklid ja funktsioonid Coverage Results" MODIFIED="1797179644357" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Akna_loomine_ja_kujundid.coverage" NAME="Akna loomine ja kujundid Coverage Results" MODIFIED="1797176396632" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Tarkvaraarenduse_Projekt$Tekstide_ja_piltide_kasutamine_lisa.coverage" NAME="Tekstide ja piltide kasutamine lisa Coverage Results" MODIFIED="1797177844012" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />

@@ -2,7 +2,7 @@ import pygame
 import threading
 import sys
 
-# --- Globaalsed algseaded ---
+# Algseaded
 ekraani_laius = 640
 ekraani_korgus = 480
 # Lubatud suurused, mis jaguvad täpselt nii 640 kui 480-ga
